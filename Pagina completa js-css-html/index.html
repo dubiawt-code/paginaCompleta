@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="Tarjeta">
+
+        <header class="Encabezado">
+            <h2>Mi Perfil</h2>
+        </header>
+
+        <div class="seccion">
+            <h1>Duban Lobo Zabala</h1>
+            <p>Soy estudiante de 17 años, algo que me caracteriza mucho es que me interesa aprender sobre diferentes campos, por eso, actualmente estudio (ADSO), inglés y teatro.</p>
+        </div>
+
+        <div class="seccion">
+            <h3>Adivina mi número favorito</h3>
+            <p>Escribe un número del 1 al 100</p>
+            <input type="number" id="numero" min="1" max="100">
+            <button id="botonA">Adivinar</button>
+            <p id="mensajeJuego"></p>
+        </div>
+
+        <div class="seccion">
+            <h3>Mis pasiones</h3>
+            <select id="seleccionarpaciones">
+                <option value="inicio">Selecciona una opción</option>
+                <option value="leer">Leer</option>
+                <option value="trotar">Trotar</option>
+                <option value="escribir">Escribir</option>
+            </select>
+
+            <p id="textoPasion">Selecciona una opción del menú</p>
+
+            <div class="imagenes">
+                <img id="imagenPasion" src="IMAGENES/base.png" alt="Imagen base">
+            </div>
+        </div>
+
+        <div class="seccion">
+            <button id="botonProfe">Ver mensaje</button>
+        </div>
+
+        <footer class="pie">
+            <p>SENA CTMA</p>
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
